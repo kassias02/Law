@@ -6,7 +6,7 @@ description: What happens if you miss immigration court: an in absentia removal 
 slug: in-absentia-removal-order
 mirror: orden-de-deportacion-en-ausencia
 date: 2026-09-16
-updated: 2026-11-25
+updated: 2026-11-29
 summary:
   - If you fail to appear, the judge can order removal that same day without hearing your defense.
   - Reopening is possible by motion, but the grounds are narrow and the deadlines are short.
@@ -70,7 +70,7 @@ You must also show you had a case worth hearing: a plausible defense such as [ca
 
 ## Step 3: also request a stay
 
-Filing the motion does **not** stop removal by itself. You must separately request a *stay of removal* from the judge, the BIA or ICE depending on posture. Without it, ICE can detain you and execute the order while the motion is pending.
+Filing the motion does **not** stop removal by itself. You must separately request a [*stay of removal*](/en/stay-of-removal/) from the judge, the BIA or ICE depending on posture. Without it, ICE can detain you and execute the order while the motion is pending.
 
 ## Risks while you wait
 
