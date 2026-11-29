@@ -6,7 +6,7 @@ description: Qué pasa si no se presenta a una audiencia de inmigración, qué e
 slug: orden-de-deportacion-en-ausencia
 mirror: in-absentia-removal-order
 date: 2026-09-16
-updated: 2026-10-28
+updated: 2026-11-29
 summary:
   - Si no se presenta, el juez puede ordenar su deportación ese mismo día sin escuchar su defensa.
   - Se puede pedir reabrir el caso con una moción, pero los plazos son cortos y los motivos son limitados.
@@ -67,7 +67,7 @@ Además, debe mostrar que tenía un caso que valía la pena: una defensa razonab
 
 ## Paso 3: pida también una suspensión
 
-Presentar la moción **no detiene** la deportación por sí sola. Hay que solicitar además un *stay of removal*, ante el juez, la BIA o ICE según el caso. Sin eso, ICE puede detenerle y ejecutar la orden mientras su moción está pendiente.
+Presentar la moción **no detiene** la deportación por sí sola. Hay que solicitar además un [*stay* o suspensión de la deportación](/suspension-de-deportacion/), ante el juez, la BIA o ICE según el caso. Sin eso, ICE puede detenerle y ejecutar la orden mientras su moción está pendiente.
 
 ## Riesgos mientras espera
 
