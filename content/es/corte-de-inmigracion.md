@@ -120,7 +120,7 @@ Cambiar la dirección con USCIS o con el correo postal no la cambia ante la cort
 
 ## Después de la decisión
 
-- Si el juez **concede** el alivio, obtiene el estatus correspondiente (por ejemplo, residencia en el caso de [cancelación de deportación](/cancelacion-de-deportacion/) o ajuste). El gobierno puede apelar.
+- Si el juez **concede** el alivio, obtiene el estatus correspondiente (por ejemplo, residencia en el caso de [cancelación de deportación](/cancelacion-de-deportacion/) o [ajuste de estatus](/ajuste-de-estatus-en-corte/)). El gobierno puede apelar.
 - Si el juez **niega** el alivio y ordena la deportación, usted tiene **30 días** para apelar a la Junta de Apelaciones de Inmigración (BIA). La apelación suspende la orden. Una decisión negativa de la BIA puede llevarse a la corte federal de apelaciones.
 - Si acepta **[salida voluntaria](/salida-voluntaria/)**, debe salir del país en el plazo fijado (hasta 60 o 120 días) y por su cuenta; si no lo hace, la salida voluntaria se convierte automáticamente en orden de deportación con multa.
 

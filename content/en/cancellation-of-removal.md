@@ -7,7 +7,7 @@ slug: cancellation-of-removal
 mirror: cancelacion-de-deportacion
 order: 4
 date: 2026-09-16
-updated: 2026-11-04
+updated: 2026-11-29
 summary:
   - Cancellation is requested only before an immigration judge, inside removal proceedings. There is no way to apply for it with USCIS in advance.
   - For non-residents it requires ten years of continuous physical presence, good moral character, no disqualifying convictions, and exceptional and extremely unusual hardship to a U.S. citizen or LPR spouse, parent or child.
@@ -24,6 +24,10 @@ sources:
   - EOIR – Form EOIR-42A (lawful permanent residents)|https://www.justice.gov/media/1191956/dl
   - Supreme Court – Niz-Chavez v. Garland (2021)|https://www.supremecourt.gov/opinions/20pdf/19-863_6jgm.pdf
   - Supreme Court – Wilkinson v. Garland (2024)|https://www.supremecourt.gov/opinions/23pdf/601us1r10_k5fm.pdf
+  - 8 C.F.R. § 1103.7 – EOIR fees (Cornell LII)|https://www.law.cornell.edu/cfr/text/8/1103.7
+  - 8 C.F.R. § 1103.7 – EOIR fees (eCFR)|https://www.ecfr.gov/current/title-8/chapter-V/subchapter-A/part-1103/section-1103.7
+  - DOJ – Inflation Adjustment for EOIR OBBBA Fees; FY 2027 (91 FR 54213, 08/21/2026)|https://www.federalregister.gov/documents/2026/08/21/2026-17146/inflation-adjustment-for-eoir-obbba-fees-fiscal-year-2027
+  - USCIS – Immigration Benefits in EOIR Proceedings (biometrics and payment, 07/20/2026)|https://www.uscis.gov/laws-and-policy/other-resources/immigration-benefits-in-eoir-proceedings
 faq:
   - Can I apply for cancellation if I am not in proceedings?|No. It exists only as relief inside removal proceedings before a judge. Deliberately triggering proceedings to apply is an extremely risky strategy no serious attorney recommends without detailed analysis.
   - Do my adult children count as qualifying relatives?|For non-resident cancellation, a child must still be unmarried and under 21 when the immigration judge decides the application (Matter of Isidro-Zamorano, BIA 2012). A spouse or parent also qualifies if they are a citizen or lawful permanent resident.
@@ -31,13 +35,15 @@ faq:
   - What are the requirements for non-LPR cancellation of removal?|Ten years of continuous physical presence, good moral character during that period, no conviction under INA §§ 212(a)(2), 237(a)(2) or 237(a)(3), and exceptional and extremely unusual hardship to a U.S. citizen or LPR spouse, parent or child. You must also merit a favorable exercise of discretion.
   - How many cancellation of removal cases can be granted each year?|Up to 4,000 non-LPR grants per fiscal year. Certain NACARA beneficiaries are not counted, and when the cap is reached judges reserve approvals until a number becomes available.
   - What evidence does Form EOIR-42B ask for?|The form's instructions list proof of presence such as leases, receipts, school, church and employment records and tax payments; police records and affidavits for good moral character; and official records proving your relationship to the qualifying relatives.
+  - What is the difference between Form EOIR-42A and Form EOIR-42B?|Form EOIR-42A is cancellation for certain permanent residents: 5 years as an LPR, 7 years of continuous residence after an admission, and no aggravated felony conviction. Form EOIR-42B is cancellation for non-permanent residents: 10 years of presence, good moral character, certain disqualifying convictions, and exceptional and extremely unusual hardship to a qualifying U.S. citizen or LPR spouse, parent, or child.
+  - How much do Form EOIR-42A and Form EOIR-42B cost?|8 C.F.R. § 1103.7 sets the current fees, which are adjusted periodically. For applications filed on or after October 1, 2026, the EOIR total without biometrics is $730 for Form EOIR-42A and $1,690 for Form EOIR-42B (91 FR 54213). USCIS states that the biometric services fee for those forms has been $30 since April 1, 2024. Confirm the current amounts and payment method on the official pages.
 ---
 <h2 id="who-qualifies-for-cancellation">What are the requirements for cancellation of removal?</h2>
 <p>For non-permanent residents (Form EOIR-42B), you must show an immigration judge 10 years of continuous physical presence, good moral character during that time, no disqualifying convictions, and exceptional and extremely unusual hardship to a U.S. citizen or LPR spouse, parent or child. Permanent residents use Form EOIR-42A, which has different requirements (<a href="https://www.justice.gov/eoir/cancellation-removal-nonpermanent-residents">EOIR</a>).</p>
 
 ## What is cancellation of removal, the "ten-year law"?
 
-**Cancellation of removal** — often called "the ten-year law" — allows an immigration judge to stop a deportation and grant lawful permanent residence to someone with long-standing ties to the United States. There are two versions with different requirements. It exists **only in court**: there is no USCIS application for it outside removal proceedings.
+**Cancellation of removal** — often called "the ten-year law" — allows an immigration judge to stop a deportation and grant lawful permanent residence to someone with long-standing ties to the United States. There are two versions with different requirements. It exists **only in court**: there is no USCIS application for it outside removal proceedings. It is not the same as [adjustment of status in immigration court](/en/adjustment-of-status-in-court/), which is filed on Form I-485 and has different requirements.
 
 ## What are the non-LPR requirements (Form EOIR-42B)?
 
@@ -72,6 +78,10 @@ For residents facing removal, usually because of a conviction:
 
 No hardship showing is required. The judge balances the positives — family, employment, rehabilitation — against the negatives.
 
+## How much do Form EOIR-42A and Form EOIR-42B cost?
+
+For applications filed on or after **October 1, 2026** (fiscal year 2027), [8 C.F.R. § 1103.7](https://www.law.cornell.edu/cfr/text/8/1103.7), as amended by the inflation adjustment published on August 21, 2026 ([91 FR 54213](https://www.federalregister.gov/documents/2026/08/21/2026-17146/inflation-adjustment-for-eoir-obbba-fees-fiscal-year-2027)), sets an EOIR total fee, **excluding biometrics**, of **$730** for Form EOIR-42A and **$1,690** for Form EOIR-42B. USCIS states that the biometric services fee for those forms has been **$30** since April 1, 2024, and that fees for applications filed with the court are paid through the EOIR payment portal ([Immigration Benefits in EOIR Proceedings](https://www.uscis.gov/laws-and-policy/other-resources/immigration-benefits-in-eoir-proceedings), July 20, 2026). Confirm the current amounts: those OBBBA fees are adjusted annually. EOIR rejects filings that are not accompanied by the proper fee or a request for an applicable fee waiver.
+
 ## What happens if cancellation is granted?
 
 The judge cancels the order and you receive or keep lawful permanent residence. For non-residents it is granted as of the decision, subject to the annual cap. It is available only once in a lifetime.
@@ -101,5 +111,13 @@ Up to 4,000 non-LPR grants per fiscal year. Certain NACARA beneficiaries are not
 ### What evidence does Form EOIR-42B ask for?
 
 The form's instructions list proof of presence such as leases, receipts, school, church and employment records and tax payments; police records and affidavits for good moral character; and official records proving your relationship to the qualifying relatives.
+
+### What is the difference between Form EOIR-42A and Form EOIR-42B?
+
+Form EOIR-42A is cancellation for certain permanent residents: 5 years as an LPR, 7 years of continuous residence after an admission, and no aggravated felony conviction. Form EOIR-42B is cancellation for non-permanent residents: 10 years of presence, good moral character, certain disqualifying convictions, and exceptional and extremely unusual hardship to a qualifying U.S. citizen or LPR spouse, parent, or child.
+
+### How much do Form EOIR-42A and Form EOIR-42B cost?
+
+8 C.F.R. § 1103.7 sets the current fees, which are adjusted periodically. For applications filed on or after October 1, 2026, the EOIR total without biometrics is $730 for Form EOIR-42A and $1,690 for Form EOIR-42B (91 FR 54213). USCIS states that the biometric services fee for those forms has been $30 since April 1, 2024. Confirm the current amounts and payment method on the official pages.
 
 <div class="btn-row">{{CONTACT_BUTTONS}}</div>

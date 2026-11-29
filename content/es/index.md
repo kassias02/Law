@@ -40,7 +40,7 @@ En la corte de inmigración usted puede pedir que el juez le permita quedarse. L
 
 - **[Cancelación de deportación](/cancelacion-de-deportacion/)** — para personas con muchos años en el país y familiares ciudadanos o residentes.
 - **[Asilo defensivo, retención de expulsión y CAT](/asilo-defensivo/)** — si teme persecución o tortura en su país.
-- **Ajuste de estatus** — si tiene una petición familiar aprobada y cumple los requisitos.
+- **[Ajuste de estatus](/ajuste-de-estatus-en-corte/)** — si tiene una petición familiar aprobada y cumple los requisitos.
 - **[Salida voluntaria](/salida-voluntaria/)** — no es quedarse, pero evita una orden de deportación formal.
 
 Cada una tiene requisitos estrictos y plazos. Un abogado con licencia puede decirle cuál aplica a su caso; este sitio solo explica cómo funcionan.

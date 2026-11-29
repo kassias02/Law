@@ -40,7 +40,7 @@ In immigration court you can ask the judge to let you stay. The most common form
 
 - **[Cancellation of removal](/en/cancellation-of-removal/)** — for people with long presence in the U.S. and qualifying U.S. citizen or resident relatives.
 - **[Defensive asylum, withholding of removal and CAT](/en/defensive-asylum/)** — if you fear persecution or torture in your home country.
-- **Adjustment of status** — if you have an approved family petition and meet the requirements.
+- **[Adjustment of status](/en/adjustment-of-status-in-court/)** — if you have an approved family petition and meet the requirements.
 - **[Voluntary departure](/en/voluntary-departure/)** — not a way to stay, but it avoids a formal removal order.
 
 Each has strict requirements and deadlines. A licensed attorney can tell you which one fits your case; this site only explains how they work.

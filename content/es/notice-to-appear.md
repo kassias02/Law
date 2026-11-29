@@ -7,7 +7,7 @@ slug: notice-to-appear
 mirror: notice-to-appear
 order: 1
 date: 2026-09-16
-updated: 2026-11-04
+updated: 2026-11-29
 summary:
   - El NTA es el documento que abre su caso en la corte de inmigración. No es una orden de deportación.
   - Confirme la fecha, hora y lugar de su audiencia en el sistema de EOIR (1-800-898-7180). El NTA puede tener datos incompletos.
@@ -79,7 +79,7 @@ Un abogado analizará si el NTA tiene errores que puedan ayudarle, entre otros:
 
 - Si los cargos y los hechos son correctos.
 - Si el NTA incluía fecha y hora de la audiencia, lo que afecta a la llamada *regla de detención del tiempo* (stop-time rule) para la [cancelación de deportación](/cancelacion-de-deportacion/).
-- Si usted es elegible para alguna forma de alivio: cancelación, [asilo, retención o CAT](/asilo-defensivo/), ajuste de estatus, o salida voluntaria.
+- Si usted es elegible para alguna forma de alivio: cancelación, [asilo, retención o CAT](/asilo-defensivo/), [ajuste de estatus](/ajuste-de-estatus-en-corte/), o salida voluntaria.
 
 ## Preguntas frecuentes
 
