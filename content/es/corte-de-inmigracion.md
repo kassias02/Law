@@ -7,7 +7,7 @@ slug: corte-de-inmigracion
 mirror: immigration-court
 order: 3
 date: 2026-09-16
-updated: 2026-11-09
+updated: 2026-11-29
 summary:
   - La corte de inmigración (EOIR), también llamada corte de migración, depende del Departamento de Justicia, no de USCIS ni de ICE.
   - Su próxima fecha de corte se consulta con el A-Number en el portal ACIS de EOIR o en la línea gratuita 1-800-898-7180 (24 horas, inglés y español).
@@ -120,7 +120,7 @@ Cambiar la dirección con USCIS o con el correo postal no la cambia ante la cort
 
 ## Después de la decisión
 
-- Si el juez **concede** el alivio, obtiene el estatus correspondiente (por ejemplo, residencia en el caso de [cancelación de deportación](/cancelacion-de-deportacion/) o ajuste). El gobierno puede apelar.
+- Si el juez **concede** el alivio, obtiene el estatus correspondiente (por ejemplo, residencia en el caso de [cancelación de deportación](/cancelacion-de-deportacion/) o [ajuste de estatus](/ajuste-de-estatus-en-corte/)). El gobierno puede apelar.
 - Si el juez **niega** el alivio y ordena la deportación, usted tiene **30 días** para apelar a la Junta de Apelaciones de Inmigración (BIA). La apelación suspende la orden. Una decisión negativa de la BIA puede llevarse a la corte federal de apelaciones.
 - Si acepta **salida voluntaria**, debe salir del país en el plazo fijado (hasta 60 o 120 días) y por su cuenta; si no lo hace, la salida voluntaria se convierte automáticamente en orden de deportación con multa.
 

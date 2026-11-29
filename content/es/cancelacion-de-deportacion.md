@@ -7,7 +7,7 @@ slug: cancelacion-de-deportacion
 mirror: cancellation-of-removal
 order: 4
 date: 2026-09-16
-updated: 2026-11-04
+updated: 2026-11-29
 summary:
   - Es una defensa que solo se pide ante el juez de inmigración, dentro de un proceso de deportación. No se puede solicitar por adelantado ante USCIS.
   - Residentes permanentes (EOIR-42A) - 5 años como residente, 7 años de residencia continua tras una admisión y ninguna condena por delito con agravantes.
@@ -26,6 +26,10 @@ sources:
   - EOIR – Formulario EOIR-42A (residentes permanentes)|https://www.justice.gov/media/1191956/dl
   - Corte Suprema – Pereira v. Sessions (2018) y Niz-Chavez v. Garland (2021)|https://www.supremecourt.gov/opinions/20pdf/19-863_6jgm.pdf
   - Corte Suprema – Wilkinson v. Garland (2024), revisión del criterio de sufrimiento|https://www.supremecourt.gov/opinions/23pdf/601us1r10_k5fm.pdf
+  - 8 C.F.R. § 1103.7 – Tarifas de EOIR (Cornell LII)|https://www.law.cornell.edu/cfr/text/8/1103.7
+  - 8 C.F.R. § 1103.7 – Tarifas de EOIR (eCFR)|https://www.ecfr.gov/current/title-8/chapter-V/subchapter-A/part-1103/section-1103.7
+  - DOJ – Inflation Adjustment for EOIR OBBBA Fees; FY 2027 (91 FR 54213, 21/08/2026)|https://www.federalregister.gov/documents/2026/08/21/2026-17146/inflation-adjustment-for-eoir-obbba-fees-fiscal-year-2027
+  - USCIS – Immigration Benefits in EOIR Proceedings (biometría y pago, 20/07/2026)|https://www.uscis.gov/laws-and-policy/other-resources/immigration-benefits-in-eoir-proceedings
 faq:
   - ¿Quién es elegible para la cancelación de deportación por 10 años?|Diez años de presencia física continua antes de la solicitud, buen carácter moral durante ese tiempo, no tener condenas por ciertos delitos y demostrar sufrimiento excepcional y extremadamente inusual de un cónyuge, padre o hijo ciudadano o residente.
   - ¿Cuáles son los requisitos para residentes permanentes?|Haber sido residente permanente al menos 5 años, haber residido de forma continua 7 años después de una admisión en cualquier estatus y no tener condenas por delito con agravantes. No hace falta demostrar sufrimiento de un familiar.
@@ -34,6 +38,7 @@ faq:
   - ¿Cuántas cancelaciones de deportación se conceden al año?|La ley fija un máximo de 4,000 por año fiscal para la cancelación de no residentes. Cuando se agota, el juez debe reservar la decisión favorable hasta que haya un cupo disponible en un año fiscal siguiente.
   - ¿Mis hijos cuentan como familiares calificados si ya son mayores?|Para la cancelación de no residentes, el hijo debe seguir siendo menor de 21 años y soltero cuando el juez de inmigración decide la solicitud (Matter of Isidro-Zamorano, BIA 2012). Los padres y el cónyuge también califican si son ciudadanos o residentes.
   - ¿Qué es el sufrimiento "excepcional y extremadamente inusual"?|Es un estándar mucho más alto que el sufrimiento normal de una separación. Se examinan la salud, la edad, la educación, las condiciones del país y la situación económica del familiar calificado. Casos con un hijo con una enfermedad o discapacidad grave son los más típicos.
+  - ¿Qué diferencia hay entre el Formulario EOIR-42A y el EOIR-42B?|El EOIR-42A es la cancelación para ciertos residentes permanentes: 5 años como residente, 7 años de residencia continua tras una admisión y ninguna condena por delito con agravantes. El EOIR-42B es la cancelación para no residentes: 10 años de presencia, buen carácter moral, ciertas condenas que descalifican y sufrimiento excepcional y extremadamente inusual de un cónyuge, padre o hijo ciudadano o residente.
 ---
 <h2 id="quien-puede-pedir-la-cancelacion">¿Quién califica para la cancelación de deportación por 10 años?</h2>
 <p>Califica quien, dentro de un proceso de deportación, demuestra ante el juez 10 años de presencia física continua, buen carácter moral durante ese tiempo, ninguna condena por ciertos delitos y un sufrimiento "excepcional y extremadamente inusual" para su cónyuge, padre o hijo ciudadano o residente. Se pide con el <a href="https://www.justice.gov/eoir/cancellation-removal-nonpermanent-residents">Formulario EOIR-42B</a>; no ante USCIS.</p>
@@ -42,7 +47,7 @@ faq:
 
 La **cancelación de remoción** (*cancellation of removal*), conocida popularmente como "la ley de los 10 años", permite al juez de inmigración detener una deportación y conceder la residencia permanente a personas que llevan muchos años en el país. Existen dos versiones, con requisitos distintos, ambas en la sección 240A de la ley de inmigración (INA): la del apartado (a) para residentes permanentes y la del apartado (b) para no residentes.
 
-Es una defensa **exclusiva de la [corte de inmigración](/corte-de-inmigracion/)**: no existe un trámite ante USCIS para pedirla fuera de un proceso de deportación.
+Es una defensa **exclusiva de la [corte de inmigración](/corte-de-inmigracion/)**: no existe un trámite ante USCIS para pedirla fuera de un proceso de deportación. No se confunde con el [ajuste de estatus en la corte](/ajuste-de-estatus-en-corte/), que se pide con el Formulario I-485 y tiene otros requisitos.
 
 | | Residentes permanentes (42A) | No residentes (42B) |
 |---|---|---|
@@ -88,6 +93,10 @@ Para residentes que enfrentan deportación (normalmente por una condena), los re
 Aquí no se exige demostrar sufrimiento de un familiar: el juez decide de forma discrecional, sopesando lo positivo (familia, trabajo, rehabilitación) frente a lo negativo (el delito, otros antecedentes).
 
 Se solicita con el **[Formulario EOIR-42A](https://www.justice.gov/media/1191956/dl)**. Sus instrucciones piden copias de todos los documentos que DHS le haya emitido y todos los documentos sobre su historial penal, incluidas las sentencias.
+
+## ¿Cuánto cuestan el EOIR-42A y el EOIR-42B?
+
+Para solicitudes presentadas a partir del **1 de octubre de 2026** (año fiscal 2027), el [8 C.F.R. § 1103.7](https://www.law.cornell.edu/cfr/text/8/1103.7), según el ajuste publicado el 21 de agosto de 2026 ([91 FR 54213](https://www.federalregister.gov/documents/2026/08/21/2026-17146/inflation-adjustment-for-eoir-obbba-fees-fiscal-year-2027)), fija un total de tarifas EOIR, **sin biometría**, de **730 dólares** para el EOIR-42A y de **1.690 dólares** para el EOIR-42B. USCIS indica que la tarifa de servicios biométricos de esos formularios es de **30 dólares** desde el 1 de abril de 2024, y que las tarifas de las solicitudes que se presentan ante la corte se pagan por el portal de pago de EOIR ([página de beneficios en procesos EOIR](https://www.uscis.gov/laws-and-policy/other-resources/immigration-benefits-in-eoir-proceedings), 20/07/2026). Confirme las cantidades actuales: esas tarifas OBBBA se ajustan anualmente. EOIR rechaza las solicitudes que no vayan acompañadas de la tarifa correcta o de una solicitud de exención aplicable.
 
 ## ¿Quién no puede pedir la cancelación?
 
@@ -139,5 +148,9 @@ Para la cancelación de no residentes, el hijo debe seguir siendo menor de 21 a�
 ### ¿Qué es el sufrimiento "excepcional y extremadamente inusual"?
 
 Es un estándar mucho más alto que el sufrimiento normal de una separación. Se examinan la salud, la edad, la educación, las condiciones del país y la situación económica del familiar calificado. Casos con un hijo con una enfermedad o discapacidad grave son los más típicos.
+
+### ¿Qué diferencia hay entre el Formulario EOIR-42A y el EOIR-42B?
+
+El EOIR-42A es la cancelación para ciertos residentes permanentes: 5 años como residente, 7 años de residencia continua tras una admisión y ninguna condena por delito con agravantes. El EOIR-42B es la cancelación para no residentes: 10 años de presencia, buen carácter moral, ciertas condenas que descalifican y sufrimiento excepcional y extremadamente inusual de un cónyuge, padre o hijo ciudadano o residente.
 
 <div class="btn-row">{{CONTACT_BUTTONS}}</div>

@@ -7,7 +7,7 @@ slug: notice-to-appear
 mirror: notice-to-appear
 order: 1
 date: 2026-09-16
-updated: 2026-11-04
+updated: 2026-11-29
 summary:
   - The NTA opens your case in immigration court. It is not a removal order.
   - Confirm the date, time and location through the EOIR system (1-800-898-7180). Many NTAs are issued incomplete.
@@ -78,7 +78,7 @@ Avoid anyone offering to "fix" your case who is not a licensed attorney or a DOJ
 
 - Whether the charges and factual allegations are accurate.
 - Whether the NTA included the hearing date and time, which affects the **stop-time rule** for [cancellation of removal](/en/cancellation-of-removal/).
-- Whether you qualify for any relief: cancellation, [asylum, withholding or CAT](/en/defensive-asylum/), adjustment of status, or voluntary departure.
+- Whether you qualify for any relief: cancellation, [asylum, withholding or CAT](/en/defensive-asylum/), [adjustment of status](/en/adjustment-of-status-in-court/), or voluntary departure.
 
 ## Frequently asked questions
 

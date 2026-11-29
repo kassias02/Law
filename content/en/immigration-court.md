@@ -7,7 +7,7 @@ slug: immigration-court
 mirror: corte-de-inmigracion
 order: 3
 date: 2026-09-16
-updated: 2026-11-09
+updated: 2026-11-29
 summary:
   - Immigration court (EOIR) sits inside the Department of Justice, separate from USCIS and ICE. The judge is independent of the government attorney.
   - Check your next court date with your A-Number on EOIR's ACIS portal or the free 1-800-898-7180 hotline (24/7, English and Spanish).
@@ -107,7 +107,7 @@ Within **5 days** of any move, you must give the court handling your case writte
 
 ## After the decision
 
-- If relief is **granted**, you receive the corresponding status. The government may appeal.
+- If relief is **granted**, you receive the corresponding status (for example, lawful permanent residence in [cancellation of removal](/en/cancellation-of-removal/) or [adjustment of status](/en/adjustment-of-status-in-court/)). The government may appeal.
 - If relief is **denied** and removal ordered, you have **30 days** to appeal to the **BIA**. The appeal stays the order. A negative BIA decision can go to a federal court of appeals.
 - If you accept **voluntary departure**, you must leave within the period set (up to 60 or 120 days) at your own expense; if you do not, it converts automatically into a removal order with a civil penalty.
 
