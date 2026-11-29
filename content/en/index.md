@@ -27,7 +27,7 @@ faq:
 </ul>
 
 <div class="notice">
-<p><strong>The single most important thing:</strong> do not miss a hearing. If you fail to appear, the judge can order you <a href="/en/in-absentia-removal-order/">removed in absentia</a> that same day. Confirm your date through the EOIR automated system: <strong>1-800-898-7180</strong> or <a href="https://acis.eoir.justice.gov/" rel="noopener nofollow">acis.eoir.justice.gov</a> with your A-Number.</p>
+<p><strong>The single most important thing:</strong> do not miss a hearing. If you fail to appear, the judge can order you <a href="/en/in-absentia-removal-order/">removed in absentia</a> that same day. If you already have a final order, see how to request a <a href="/en/stay-of-removal/">stay of removal</a>. Confirm your date through the EOIR automated system: <strong>1-800-898-7180</strong> or <a href="https://acis.eoir.justice.gov/" rel="noopener nofollow">acis.eoir.justice.gov</a> with your A-Number.</p>
 </div>
 
 ## Detention and bond
@@ -41,7 +41,7 @@ In immigration court you can ask the judge to let you stay. The most common form
 - **[Cancellation of removal](/en/cancellation-of-removal/)** — for people with long presence in the U.S. and qualifying U.S. citizen or resident relatives.
 - **[Defensive asylum, withholding of removal and CAT](/en/defensive-asylum/)** — if you fear persecution or torture in your home country.
 - **[Adjustment of status](/en/adjustment-of-status-in-court/)** — if you have an approved family petition and meet the requirements.
-- **Voluntary departure** — not a way to stay, but it avoids a formal removal order.
+- **[Voluntary departure](/en/voluntary-departure/)** — not a way to stay, but it avoids a formal removal order.
 
 Each has strict requirements and deadlines. A licensed attorney can tell you which one fits your case; this site only explains how they work.
 

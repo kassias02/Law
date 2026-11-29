@@ -109,7 +109,7 @@ Within **5 days** of any move, you must give the court handling your case writte
 
 - If relief is **granted**, you receive the corresponding status (for example, lawful permanent residence in [cancellation of removal](/en/cancellation-of-removal/) or [adjustment of status](/en/adjustment-of-status-in-court/)). The government may appeal.
 - If relief is **denied** and removal ordered, you have **30 days** to appeal to the **BIA**. The appeal stays the order. A negative BIA decision can go to a federal court of appeals.
-- If you accept **voluntary departure**, you must leave within the period set (up to 60 or 120 days) at your own expense; if you do not, it converts automatically into a removal order with a civil penalty.
+- If you accept **[voluntary departure](/en/voluntary-departure/)**, you must leave within the period set (up to 60 or 120 days) at your own expense; if you do not, it converts automatically into a removal order with a civil penalty.
 
 ## How much counsel matters
 

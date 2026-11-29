@@ -27,7 +27,7 @@ faq:
 </ul>
 
 <div class="notice">
-<p><strong>Lo más importante:</strong> no falte a ninguna audiencia. Si no se presenta, el juez puede ordenar su <a href="/orden-de-deportacion-en-ausencia/">deportación en ausencia</a> ese mismo día. Confirme su fecha en el sistema automatizado de EOIR: <strong>1-800-898-7180</strong> o <a href="https://acis.eoir.justice.gov/" rel="noopener nofollow">acis.eoir.justice.gov</a> con su número A.</p>
+<p><strong>Lo más importante:</strong> no falte a ninguna audiencia. Si no se presenta, el juez puede ordenar su <a href="/orden-de-deportacion-en-ausencia/">deportación en ausencia</a> ese mismo día. Si ya hay una orden final, vea cómo pedir una <a href="/suspension-de-deportacion/">suspensión o stay de deportación</a>. Confirme su fecha en el sistema automatizado de EOIR: <strong>1-800-898-7180</strong> o <a href="https://acis.eoir.justice.gov/" rel="noopener nofollow">acis.eoir.justice.gov</a> con su número A.</p>
 </div>
 
 ## Detención y fianza
@@ -41,7 +41,7 @@ En la corte de inmigración usted puede pedir que el juez le permita quedarse. L
 - **[Cancelación de deportación](/cancelacion-de-deportacion/)** — para personas con muchos años en el país y familiares ciudadanos o residentes.
 - **[Asilo defensivo, retención de expulsión y CAT](/asilo-defensivo/)** — si teme persecución o tortura en su país.
 - **[Ajuste de estatus](/ajuste-de-estatus-en-corte/)** — si tiene una petición familiar aprobada y cumple los requisitos.
-- **Salida voluntaria** — no es quedarse, pero evita una orden de deportación formal.
+- **[Salida voluntaria](/salida-voluntaria/)** — no es quedarse, pero evita una orden de deportación formal.
 
 Cada una tiene requisitos estrictos y plazos. Un abogado con licencia puede decirle cuál aplica a su caso; este sitio solo explica cómo funcionan.
 
