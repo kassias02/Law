@@ -31,6 +31,10 @@ faq:
 ---
 This page describes rights that apply to everyone in the United States regardless of immigration status. It is not legal advice about your case.
 
+<div class="notice">
+<p><strong>Free PDF guide:</strong> <a href="/ICE-Arrest-Guide-2026.pdf">What to Do If Arrested by ICE (United States)</a> (PDF, 10 pages, December 4, 2026). A printable summary of your rights during an arrest, warrants, custody, bond and next steps, with official sources. It is not legal advice.</p>
+</div>
+
 ## If they knock
 
 **Do not open immediately.** You can speak through a closed door. Opening the door is sometimes treated as allowing entry.

@@ -37,6 +37,10 @@ After an arrest, ICE records the person's information and decides whether to ope
 
 **Notice:** this page explains the law and procedures in general terms, using official sources, as of October 28, 2026. It is not legal advice: talk to a licensed immigration attorney about your case.
 
+<div class="notice">
+<p><strong>Free PDF guide:</strong> <a href="/ICE-Arrest-Guide-2026.pdf">What to Do If Arrested by ICE (United States)</a> (PDF, 10 pages, December 4, 2026). A printable summary of your rights during an arrest, warrants, custody, bond and next steps, with official sources. It is not legal advice.</p>
+</div>
+
 ## What happens in the first hours after an ICE arrest?
 
 The regulation describes what must happen after a warrantless arrest ([8 C.F.R. § 287.3](https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-287/section-287.3)):

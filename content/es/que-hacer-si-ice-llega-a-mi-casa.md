@@ -31,6 +31,10 @@ faq:
 ---
 Esta página explica derechos que existen para cualquier persona en Estados Unidos, sin importar su estatus migratorio. No es asesoría legal para su caso.
 
+<div class="notice">
+<p><strong>Guía en PDF, gratis:</strong> <a href="/Guia-Arresto-ICE-2026.pdf">Guía: qué hacer si ICE lo arresta (Estados Unidos)</a> (PDF, 12 páginas, 4 de diciembre de 2026). Un resumen para imprimir sobre sus derechos durante un arresto, las órdenes, la custodia, la fianza y los siguientes pasos, con fuentes oficiales. No es asesoría legal.</p>
+</div>
+
 ## Si tocan a su puerta
 
 **No abra de inmediato.** Puede hablar a través de la puerta cerrada. Abrir la puerta se interpreta a veces como permitir la entrada.
