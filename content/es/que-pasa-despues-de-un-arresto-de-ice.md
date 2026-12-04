@@ -36,6 +36,10 @@ Después de un arresto, ICE registra a la persona y decide si abre un caso ante 
 
 **Aviso:** esta página explica la ley y los procedimientos de forma general, con fuentes oficiales, a fecha de 28/10/2026. No es asesoría legal: consulte con un abogado de inmigración con licencia sobre su caso.
 
+<div class="notice">
+<p><strong>Guía en PDF, gratis:</strong> <a href="/Guia-Arresto-ICE-2026.pdf">Guía: qué hacer si ICE lo arresta (Estados Unidos)</a> (PDF, 12 páginas, 4 de diciembre de 2026). Un resumen para imprimir sobre sus derechos durante un arresto, las órdenes, la custodia, la fianza y los siguientes pasos, con fuentes oficiales. No es asesoría legal.</p>
+</div>
+
 ## ¿Qué pasa en las primeras horas después de un arresto de ICE?
 
 El reglamento describe qué debe ocurrir tras un arresto sin orden judicial ([8 C.F.R. § 287.3](https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-287/section-287.3)):
